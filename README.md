@@ -167,3 +167,5 @@ Run `TestRunner` to execute automated assertions covering:
 8. Java 8 Streams filtering & average consultation fee calculation
 9. AI Engine symptom mapping and appointment slot suggestions
 10. CSV file export/import and binary serialization (`.ser`)
+
+
